@@ -1,0 +1,45 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "python-file-explorer-tk"
+version = "0.1.0"
+description = "A clean, Tkinter-based File Explorer with copy/move/rename/delete and search."
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [
+  { name = "Mobin Yousefi", email = "dev@example.com" }
+]
+keywords = ["tkinter", "file explorer", "gui", "python"]
+classifiers = [
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Environment :: Win32 (MS Windows)",
+  "Environment :: X11 Applications",
+  "Environment :: MacOS X",
+  "Topic :: Desktop Environment :: File Managers",
+]
+
+[project.urls]
+Homepage = "https://github.com/mobinyousefi-cs/python-file-explorer"
+
+[project.scripts]
+file-explorer = "file_explorer.app:run"
+
+[tool.black]
+line-length = 100
+
+[tool.ruff]
+line-length = 100
+select = ["E", "F", "W", "I", "UP", "B"]
+ignore = ["E203"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
